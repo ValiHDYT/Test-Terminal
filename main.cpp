@@ -18,7 +18,7 @@ int main() {
         if (Input == "help") {
 
             std::cout << "  cd | so you can go into Different File Directories\n";
-            std::cout << " dir | Shows you available files and Directories\n";
+            std::cout << "  ls | Shows you available files and Directories\n";
             std::cout << "nano | lets you edit that Files\n";
             std::cout << "sudo | Runs the Commands with Administrative/Super User Permission\n";
 
@@ -30,7 +30,7 @@ int main() {
 
         }
 
-        else if (Input == "dir") {
+        else if (Input == "ls") {
             if (Directory == "/Desktop") {
                 std::cout << "Projects\n";
                 std::cout << "School\n";
