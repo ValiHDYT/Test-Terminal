@@ -4,7 +4,7 @@
 
 int main() {
 
-    std::cout << "Test Terminal V1.2\n";
+    std::cout << "Test Terminal V1.3\n";
 
     std::string Directory = "";
 
@@ -28,6 +28,10 @@ int main() {
 
             Directory = "/Desktop";
 
+        }
+
+        else if (Input.substr(0, 5) == "echo ") {
+            std::cout << Input.substr(5) << "\n";
         }
 
         else if (Input == "ls") {
@@ -105,6 +109,25 @@ int main() {
                         std::cout << "    }\n";
                         std::cout << "}\n";
                     }
+        }
+        
+        else if (Input == "cd ..") {
+            Directory = "";
+        }
+
+        else if (Input == "cd -h") {
+            std::cout << "Use cd \"Directory\" to use the Terminal in this Specific Directory.\n";
+            std::cout << "Use cd .. to go back to the Home Directory.\n";
+        }
+
+        else if (Input == "ls -h") {
+            std::cout << "Ls shows you the files in your current Directory.\n";
+            std::cout << "More features are coming soon...\n";
+        }
+        
+        else if (Input == "nano -h") {
+            std::cout << "Use nano \"File Name\" to show the File Contents.\n";
+            std::cout << "Features Like Editing the Files Content and more are coming soon!\n";
         }
 
         else {
